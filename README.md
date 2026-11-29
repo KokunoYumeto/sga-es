@@ -1,5 +1,7 @@
 # SGA en español: el *Séminaire de géométrie algébrique du Bois Marie* de Grothendieck (SGA 1–7)
 
+**Para leer en línea:** SGA 1 ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/sga1/)); SGA 3 ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/sga3/)); SGA 4½ ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/sga4-half/)); SGA 5 ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/sga5/)); SGA 6 ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/sga6/)); SGA 7 ([español](https://kokunoyumeto.github.io/ega-fga-sga/es/sga7/)). En el sitio, cada enunciado y cada párrafo numerado tiene su propia dirección, las referencias son enlaces y el texto se puede buscar; el sitio se construye a partir de este repositorio.
+
 Una traducción al español del *Séminaire de géométrie algébrique du Bois Marie* (SGA), los seminarios de geometría
 algebraica que Alexander Grothendieck y sus colaboradores dirigieron en el IHÉS entre 1960 y 1969 (SGA 1, SGA 2,
 SGA 3, SGA 4, SGA 5, SGA 6 y SGA 7), junto con el SGA 4½ de Pierre Deligne (1977): trece libros completos, reunidos
