@@ -49,23 +49,24 @@ Todas las ediciones de EGA, FGA y SGA de este proyecto figuran en
 
 Los PDF están en la publicación del
 [15 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-15-r24), salvo los de SGA 6
-([15 de noviembre, r25](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-15-r25)) y los de SGA 3
-([26 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-26-r26)):
+([15 de noviembre, r25](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-15-r25)), los de SGA 3
+([26 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-26-r26)) y los de SGA 1, SGA 2 y SGA 4
+([30 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-30-r27)):
 
-- [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (4.226 páginas, versión
-  2026-11-15-r25); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
+- [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (3.983 páginas, versión
+  2026-11-30-r27); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
 - Lectores y fuentes por volumen:
 
 | Volumen | Edición corregida | Edición diplomática | Fuentes LaTeX |
 |---|---|---|---|
-| SGA 1 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA1_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA1_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA1_ES_fuentes.zip) |
-| SGA 2 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA2_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA2_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA2_ES_fuentes.zip) |
+| SGA 1 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA1_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA1_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA1_ES_fuentes.zip) |
+| SGA 2 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA2_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA2_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA2_ES_fuentes.zip) |
 | SGA 3, tomo I | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_I_ES_texto_1970.pdf) (texto de 1970) | una sola edición | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_I_ES_fuentes.zip) |
 | SGA 3, tomo II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_II_ES_texto_1970.pdf) (texto de 1970) | una sola edición | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_II_ES_fuentes.zip) |
 | SGA 3, tomo III | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_III_ES_texto_1970.pdf) (texto de 1970) | una sola edición | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_III_ES_fuentes.zip) |
-| SGA 4, tomo I | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_I_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_I_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_I_ES_fuentes.zip) |
-| SGA 4, tomo II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_II_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_II_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_II_ES_fuentes.zip) |
-| SGA 4, tomo III | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_III_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_III_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_TOMO_III_ES_fuentes.zip) |
+| SGA 4, tomo I | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_I_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_I_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_I_ES_fuentes.zip) |
+| SGA 4, tomo II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_II_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_II_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_II_ES_fuentes.zip) |
+| SGA 4, tomo III | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_III_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_III_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_III_ES_fuentes.zip) |
 | SGA 4½ | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_MEDIO_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_MEDIO_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA4_MEDIO_ES_fuentes.zip) |
 | SGA 5 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA5_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r24/SGA5_ES_diplomatica.pdf) | [repositorio](sources/SGA5/README.md) |
 | SGA 6 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_fuentes.zip) |
@@ -80,10 +81,16 @@ Las fuentes de SGA 1, SGA 5 y SGA 7 están también en este repositorio ([SGA 1]
 
 - Los volúmenes originales conservan sus autores, participantes y editores, nombrados en cada texto.
 - SGA 1: la edición [arXiv math/0206203v2](https://arxiv.org/abs/math/0206203v2), recomposición LaTeX de los
-  voluntarios del proyecto dirigido por Bas Edixhoven, con las notas de Michel Raynaud y la contribución de la Société
-  mathématique de France.
+  voluntarios del proyecto dirigido por Bas Edixhoven, con la contribución de la Société mathématique de France. Las
+  observaciones de actualización que Michel Raynaud añadió en esa reedición (2003) no se reproducen.
+- SGA 2: la reedición dirigida por Yves Laszlo (Société mathématique de France, Documents Mathématiques 4, 2005;
+  [arXiv math/0511279v1](https://arxiv.org/abs/math/0511279v1)), compuesta en LaTeX por voluntarios del proyecto de
+  Bas Edixhoven y adaptada al formato de la Société mathématique de France por C. Sabbah. Sus notas del editor no se
+  reproducen; en tres lugares, la edición corregida da el texto de 1968 que la reedición había sustituido.
 - SGA 3: el texto de 1970 del impreso (Lecture Notes in Mathematics 151, 152 y 153), en una sola edición. La
   reedición de P. Gille y P. Polo (Société mathématique de France, 2011) no forma parte de esta edición.
+- SGA 4: la edición LaTeX distribuida por Fabrice Orgogozo (https://www.normalesup.org/~forgogozo/SGA4/). Sus notas
+  del editor («N. del E.») no se reproducen.
 
 ## Derechos
 

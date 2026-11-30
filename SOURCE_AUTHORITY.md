@@ -17,11 +17,25 @@ Las versiones anteriores: `2026-08-27-r19` (la primera edición acumulada comple
 SGA 4½), `2026-11-10-r21` (SGA 1 y SGA 7 desde este repositorio) y `2026-11-12-r22` (quinta ronda de correcciones de
 SGA 7).
 
+## Versión 2026-11-30-r27
+
+SGA 1, SGA 2 y los tres tomos de SGA 4 se publican de nuevo sin las notas ni las adiciones de los editores de las
+reediciones de las que se tradujeron; las correcciones de esas reediciones se conservan:
+
+- SGA 1: las fuentes de este repositorio (`sources/SGA1`), sin las observaciones añadidas en 2003 por Michel Raynaud.
+- SGA 2: el pase de trabajo de Codex de agosto de 2026, sin las notas del editor de la reedición de Yves Laszlo (2005);
+  en tres lugares, el texto de 1968. Su ZIP de fuentes ya no incluye la fuente LaTeX francesa de esa reedición.
+- SGA 4, tomos I–III: las fuentes de r24, sin las notas del editor (N. del E.) de la edición LaTeX de Fabrice Orgogozo.
+  El ZIP de fuentes del tomo II incluye ahora los 96 fragmentos de texto, que faltaban en el de r24.
+
+El lector acumulado de r27 reúne esos libros, SGA 3 en el texto de 1970 (r26) y los demás libros sin cambios.
+
 ## Alcance de SGA 3
 
-SGA 3 sigue el texto de 1970 del impreso, en sus tres tomos (exposiciones I–VII_B, VIII–XVIII y XIX–XXVI, con sus
-índices). Las adiciones de la reedición de 2011 de P. Gille y P. Polo figuran solo como notas que la nombran; la
-presentación editorial de esa reedición (pp. v–xviii), obra independiente de sus editores, queda fuera de esta edición.
+Desde la versión 2026-11-26-r26, SGA 3 se publica en una sola edición: el texto de 1970 del impreso, en sus tres tomos
+(exposiciones I–VII_B, VIII–XVIII y XIX–XXVI); sus páginas preliminares dicen qué texto se sigue y cómo se hizo la
+traducción. La reedición de 2011 de P. Gille y P. Polo no forma parte de esta edición (en r24, sus adiciones figuraban
+como notas que la nombraban).
 
 ## Revisión r19
 
