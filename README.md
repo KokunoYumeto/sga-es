@@ -54,8 +54,8 @@ Los PDF están en la publicación del
 ([30 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-30-r27)) y los de SGA 4½
 ([2 de diciembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-02-r28)):
 
-- [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (3.983 páginas, versión
-  2026-11-30-r27); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
+- [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (3.996 páginas, versión
+  2026-12-02-r28); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
 - Lectores y fuentes por volumen:
 
 | Volumen | Edición corregida | Edición diplomática | Fuentes LaTeX |

@@ -25,7 +25,8 @@ decisiones trasladada o descartada con su motivo, en tres formas generadas de un
 lectura, edición diplomática y edición corregida con aparato. Procede del punto de control 23 (28 de noviembre de 2026)
 de la ejecución que construye los lectores españoles; las fuentes están en `SGA4_MEDIO_ES_fuentes.zip` y los
 registros (cada decisión, cada cambio y su fuente, las compilaciones) en `SGA4_MEDIO_ES_registros.zip` de la
-publicación. Sustituye a los libros de SGA 4½ de r24; el lector acumulado de r27 contiene todavía el de r24.
+publicación. Sustituye a los libros de SGA 4½ de r24. El lector acumulado de r28 lleva este SGA 4½ (su texto de
+lectura) y los demás libros como en r27.
 
 ## Versión 2026-11-30-r27
 
