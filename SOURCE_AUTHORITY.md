@@ -17,6 +17,16 @@ Las versiones anteriores: `2026-08-27-r19` (la primera edición acumulada comple
 SGA 4½), `2026-11-10-r21` (SGA 1 y SGA 7 desde este repositorio) y `2026-11-12-r22` (quinta ronda de correcciones de
 SGA 7).
 
+## Versión 2026-12-02-r28
+
+SGA 4½ se publica en la forma de los lectores: el texto español comparado sección por sección con el francés corregido
+de los lectores franceses de SGA 4½ (el francés cotejado página por página con el impreso), con cada una de sus 5.368
+decisiones trasladada o descartada con su motivo, en tres formas generadas de un mismo maestro anotado: texto de
+lectura, edición diplomática y edición corregida con aparato. Procede del punto de control 23 (28 de noviembre de 2026)
+de la ejecución que construye los lectores españoles; las fuentes están en `SGA4_MEDIO_ES_fuentes.zip` y los
+registros (cada decisión, cada cambio y su fuente, las compilaciones) en `SGA4_MEDIO_ES_registros.zip` de la
+publicación. Sustituye a los libros de SGA 4½ de r24; el lector acumulado de r27 contiene todavía el de r24.
+
 ## Versión 2026-11-30-r27
 
 SGA 1, SGA 2 y los tres tomos de SGA 4 se publican de nuevo sin las notas ni las adiciones de los editores de las
