@@ -17,6 +17,15 @@ Las versiones anteriores: `2026-08-27-r19` (la primera edición acumulada comple
 SGA 4½), `2026-11-10-r21` (SGA 1 y SGA 7 desde este repositorio) y `2026-11-12-r22` (quinta ronda de correcciones de
 SGA 7).
 
+## Versión 2026-12-22-r29
+
+SGA 5 y SGA 7 se publican en la forma de los lectores: el español comparado con el francés corregido, en tres formas
+generadas de un mismo maestro anotado; SGA 7 reúne sus dos tomos en un libro. Proceden del punto de control 23 (28 de
+noviembre de 2026) de la ejecución que construye los lectores españoles; lo único añadido es el apéndice editorial con el
+glosario de la traducción (22 de diciembre de 2026). Las fuentes son `SGA5_ES_fuentes.zip` y `SGA7_ES_fuentes.zip` de la
+publicación; `sources/SGA5`, `sources/SGA7I` y `sources/SGA7II` conservan el texto anterior, de noviembre. El lector
+acumulado de r28 lleva todavía los textos de r24 de estos dos volúmenes.
+
 ## Versión 2026-12-02-r28
 
 SGA 4½ se publica en la forma de los lectores: el texto español comparado sección por sección con el francés corregido
