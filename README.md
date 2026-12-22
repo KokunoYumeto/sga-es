@@ -100,8 +100,8 @@ de los textos de SGA 5, SGA 6 y SGA 7 de noviembre ([SGA 1](sources/SGA1/README.
 - SGA 4½: la composición LaTeX francesa de Daniel Miller, cuya nota de compositor no se reproduce. Desde la versión 2026-12-02-r28, el español está en la forma
   de los lectores: comparado sección por sección con el francés corregido de nuestros lectores franceses, con cada
   decisión de estos trasladada, en tres formas generadas de un maestro anotado (GPT-6 Astra, OpenAI, ChatGPT Pro mode,
-  15–28 de noviembre de 2026). La versión 2026-12-22-r32 lleva la numeración del impreso en todas las exposiciones, un
-  aparato legible y un glosario (Claude Opus 5.6, Anthropic, esfuerzo max).
+  15–28 de noviembre de 2026). La versión 2026-12-22-r32 lleva la numeración del impreso en todas las exposiciones,
+  dieciséis correcciones más ([lista](https://github.com/KokunoYumeto/sga-fr/blob/main/records/sga4_5/CORRECTIONS_SGA4HALF_20261222.tsv)), un aparato legible y un glosario (Claude Opus 5.6, Anthropic, esfuerzo max).
 
 ## Derechos
 
