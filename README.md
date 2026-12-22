@@ -29,7 +29,7 @@ textos matemáticos escritos en español.
 
 Cada volumen tiene dos ediciones, la corregida, con las correcciones aceptadas, y la diplomática, que conserva las
 lecturas del texto impreso, salvo SGA 3, que tiene una sola: el texto de 1970. El lector acumulado usa la edición
-corregida; su SGA 3 es todavía la versión del 15 de noviembre de 2026, hasta la próxima publicación de los lectores.
+corregida y, en SGA 3, el texto de 1970.
 
 ## Estado
 
@@ -56,8 +56,8 @@ Los PDF están en la publicación del
 ([2 de diciembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-02-r28)) y los de SGA 5 y SGA 7
 ([22 de diciembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-22-r29)):
 
-- [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (3.996 páginas, versión
-  2026-12-02-r28); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
+- [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (3.956 páginas, versión
+  2026-12-22-r29); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
 - Lectores y fuentes por volumen:
 
 | Volumen | Edición corregida | Edición diplomática | Fuentes LaTeX |

@@ -24,7 +24,7 @@ generadas de un mismo maestro anotado; SGA 7 reúne sus dos tomos en un libro. P
 noviembre de 2026) de la ejecución que construye los lectores españoles; lo único añadido es el apéndice editorial con el
 glosario de la traducción (22 de diciembre de 2026). Las fuentes son `SGA5_ES_fuentes.zip` y `SGA7_ES_fuentes.zip` de la
 publicación; `sources/SGA5`, `sources/SGA7I` y `sources/SGA7II` conservan el texto anterior, de noviembre. El lector
-acumulado de r28 lleva todavía los textos de r24 de estos dos volúmenes.
+acumulado de r29 lleva estos dos textos de lectura y los demás libros como en r28.
 
 ## Versión 2026-12-02-r28
 
