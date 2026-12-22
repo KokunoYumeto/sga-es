@@ -17,6 +17,16 @@ Las versiones anteriores: `2026-08-27-r19` (la primera edición acumulada comple
 SGA 4½), `2026-11-10-r21` (SGA 1 y SGA 7 desde este repositorio) y `2026-11-12-r22` (quinta ronda de correcciones de
 SGA 7).
 
+## Versión 2026-12-22-r30
+
+SGA 4 se publica en la forma de los lectores: los tres tomos en un libro, en tres formas generadas de un mismo maestro
+anotado. Procede del punto de control 23 (28 de noviembre de 2026) de la ejecución que construye los lectores españoles,
+llevado después a la edición francesa del 29 de noviembre de 2026 (sga-fr, `v2026-11-29-sga4`) y leído de nuevo en los
+escaneos en los 308 lugares en que diferían nuestras dos transcripciones del impreso. Los pasajes que la edición LaTeX
+de Fabrice Orgogozo añade al texto principal no figuran: el texto es el del impreso, con sus erratas corregidas en la
+forma corregida. Las fuentes son `SGA4_ES_fuentes.zip` y los registros `SGA4_ES_registros.zip` de la publicación.
+Sustituye a los tres tomos de r27; el lector acumulado de r29 lleva todavía el texto de r27.
+
 ## Versión 2026-12-22-r29
 
 SGA 5 y SGA 7 se publican en la forma de los lectores: el español comparado con el francés corregido, en tres formas

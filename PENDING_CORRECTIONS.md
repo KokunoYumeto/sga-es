@@ -4,20 +4,6 @@ Lo que la próxima construcción de las ediciones en español debe llevar. No se
 estas entradas. Para cada una: lo que dice el impreso (leído en el escaneo), lo que dicen nuestros textos y lo que hay
 que llevar, y dónde.
 
-## SGA 4, XVI 2.2: la hipótesis «localmente constante» que el impreso omite
-
-- **El impreso.** SGA 4, tomo 3 (Lecture Notes in Mathematics 305, 1973), exposición XVI (M. Artin), corolario 2.2,
-  p. 214, leído en el escaneo a 300 ppp: «Soit F un faisceau d'ensembles (resp. de ind-L-groupes, resp. abélien de
-  L-torsion) constructible sur X», con la conclusión de que los R^q f_*(F) son localmente constantes. El teorema 2.1, del
-  que se deduce, supone F constructible y localmente constante; sin esa hipótesis el enunciado es falso (para f la
-  identidad de la recta afín y F = i_*(Z/ℓ), con i la inclusión del origen, R^0 f_*(F) = F no es localmente constante).
-- **Nuestros textos.** El francés y el inglés la restablecen en los libros de lectura del 29 de noviembre de 2026
-  (sga-fr y sga-en, elemento OM-SOL-0863). El SGA 4 en español, tomo III (versión r27, `units/16/16_ES.tex` en
-  `SGA4_TOMO_III_ES_fuentes.zip`), dice todavía «constructible sobre $X$».
-- **Qué llevar.** En la edición corregida, como las demás erratas del impreso: `constructible sobre $X$` →
-  `constructible\sisi{}{ y localmente constante} sobre $X$` (o la forma que use la construcción); la diplomática
-  conserva el impreso.
-
 ## SGA 1, XIII 2.11: la hipótesis añadida debe enunciarse con las ramas
 
 - **El impreso.** SGA 1, exposición XIII (Mme M. Raynaud, según notas de A. Grothendieck), Lecture Notes in
@@ -45,8 +31,3 @@ que llevar, y dónde.
   Grothendieck (diciembre de 2026). Comprobado el 16 de diciembre de 2026 por Claude Opus 5.5 (Anthropic), esfuerzo
   máximo: el impreso en el escaneo, la fuente arXiv v2, la definición XIII 2.1, el contraejemplo a mano y nuestros
   textos inglés y español. Ningún experto humano lo ha comprobado.
-
-## SGA 4, XII 6.5: nada pendiente aquí
-
-Las seis erratas del impreso en XII 6.5 (tomo 3, pp. 103–105) ya están corregidas en el tomo III en español (r27,
-`\sisi`).

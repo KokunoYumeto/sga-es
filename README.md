@@ -20,6 +20,10 @@ textos matemáticos escritos en español.
   pasajes que la reedición de 2011 había cambiado, con los scripts y las comprobaciones de Claude Opus 5.5 con
   esfuerzo max. El 26 de noviembre de 2026 SGA 3 pasó a una sola edición, el texto de 1970 (Claude Opus 5.5 con
   esfuerzo high), y el tomo II se recompuso con el texto justificado (Claude Opus 5.5 con esfuerzo max).
+- **SGA 4:** el texto español comparado sección por sección con el francés corregido (GPT-6 Astra, OpenAI, ChatGPT Pro
+  mode, noviembre de 2026), llevado a la edición francesa del 29 de noviembre y leído de nuevo en los escaneos donde
+  diferían nuestras dos transcripciones del impreso; los tres tomos en un libro, en tres formas, con un glosario (Claude
+  Opus 5.6 con esfuerzo max, 22 de diciembre de 2026).
 - **SGA 5 y SGA 7:** el texto español comparado con el francés corregido, con cada decisión de los lectores franceses
   trasladada, en tres formas generadas de un maestro anotado (GPT-6 Astra, OpenAI, ChatGPT Pro mode, 15–28 de noviembre
   de 2026; publicado el 22 de diciembre de 2026 con un glosario al final de cada libro).
@@ -51,13 +55,14 @@ Todas las ediciones de EGA, FGA y SGA de este proyecto figuran en
 Los PDF están en la publicación del
 [15 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-15-r24), salvo los de SGA 6
 ([15 de noviembre, r25](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-15-r25)), los de SGA 3
-([26 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-26-r26)), los de SGA 1, SGA 2 y SGA 4
+([26 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-26-r26)), los de SGA 1 y SGA 2
 ([30 de noviembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-11-30-r27)), los de SGA 4½
-([2 de diciembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-02-r28)) y los de SGA 5 y SGA 7
-([22 de diciembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-22-r29)):
+([2 de diciembre de 2026](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-02-r28)), los de SGA 5 y SGA 7
+([22 de diciembre de 2026, r29](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-22-r29)) y los de SGA 4
+([22 de diciembre de 2026, r30](https://github.com/KokunoYumeto/sga-es/releases/tag/v2026-12-22-r30)):
 
 - [Lector acumulado](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/00_SGA_ES_CUMULATIVE_LINKED_READER.pdf) con los trece libros (3.956 páginas, versión
-  2026-12-22-r29); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
+  2026-12-22-r29; su SGA 4 es todavía el de la versión r27); [COMPONENT_COVERAGE.tsv](COMPONENT_COVERAGE.tsv) indica las páginas de cada uno.
 - Lectores y fuentes por volumen:
 
 | Volumen | Edición corregida | Edición diplomática | Fuentes LaTeX |
@@ -67,15 +72,13 @@ Los PDF están en la publicación del
 | SGA 3, tomo I | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_I_ES_texto_1970.pdf) (texto de 1970) | una sola edición | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_I_ES_fuentes.zip) |
 | SGA 3, tomo II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_II_ES_texto_1970.pdf) (texto de 1970) | una sola edición | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_II_ES_fuentes.zip) |
 | SGA 3, tomo III | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_III_ES_texto_1970.pdf) (texto de 1970) | una sola edición | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-26-r26/SGA3_TOMO_III_ES_fuentes.zip) |
-| SGA 4, tomo I | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_I_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_I_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_I_ES_fuentes.zip) |
-| SGA 4, tomo II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_II_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_II_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_II_ES_fuentes.zip) |
-| SGA 4, tomo III | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_III_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_III_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-30-r27/SGA4_TOMO_III_ES_fuentes.zip) |
+| SGA 4, tomos I, II y III | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r30/SGA4_ES_texto_de_lectura.pdf) (texto de lectura; [con aparato](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r30/SGA4_ES_corregido_aparato.pdf)) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r30/SGA4_ES_diplomatico.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r30/SGA4_ES_fuentes.zip), [registros](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r30/SGA4_ES_registros.zip) |
 | SGA 4½ | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/SGA4_MEDIO_ES_texto_de_lectura.pdf) (texto de lectura; [con aparato](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/SGA4_MEDIO_ES_corregido_aparato.pdf)) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/SGA4_MEDIO_ES_diplomatico.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/SGA4_MEDIO_ES_fuentes.zip), [registros](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-02-r28/SGA4_MEDIO_ES_registros.zip) |
 | SGA 5 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA5_ES_texto_de_lectura.pdf) (texto de lectura; [con aparato](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA5_ES_corregido_aparato.pdf)) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA5_ES_diplomatico.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA5_ES_fuentes.zip), [registros](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA5_ES_registros.zip) |
 | SGA 6 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_fuentes.zip) |
 | SGA 7, tomos I y II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_texto_de_lectura.pdf) (texto de lectura; [con aparato](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_corregido_aparato.pdf)) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_diplomatico.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_fuentes.zip), [registros](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_registros.zip) |
 
-Las fuentes actuales de SGA 5 y SGA 7 son los ZIP de la tabla. En el repositorio están también las fuentes de SGA 1 y las
+Las fuentes actuales de SGA 4, SGA 5 y SGA 7 son los ZIP de la tabla. En el repositorio están también las fuentes de SGA 1 y las
 de los textos de SGA 5, SGA 6 y SGA 7 de noviembre ([SGA 1](sources/SGA1/README.md),
 [SGA 5](sources/SGA5/README.md), [SGA 6](sources/SGA6/README.md) (con las correcciones del cotejo del francés, 15 de noviembre), [SGA 7, tomo I](sources/SGA7I), [SGA 7, tomo II](sources/SGA7II/README.md)).
 [SOURCE_AUTHORITY.md](SOURCE_AUTHORITY.md) dice de qué copia procede cada volumen.
@@ -92,8 +95,8 @@ de los textos de SGA 5, SGA 6 y SGA 7 de noviembre ([SGA 1](sources/SGA1/README.
   reproducen; en tres lugares, la edición corregida da el texto de 1968 que la reedición había sustituido.
 - SGA 3: el texto de 1970 del impreso (Lecture Notes in Mathematics 151, 152 y 153), en una sola edición. La
   reedición de P. Gille y P. Polo (Société mathématique de France, 2011) no forma parte de esta edición.
-- SGA 4: la edición LaTeX distribuida por Fabrice Orgogozo (https://www.normalesup.org/~forgogozo/SGA4/). Sus notas
-  del editor («N. del E.») no se reproducen.
+- SGA 4: la edición LaTeX distribuida por Fabrice Orgogozo (https://www.normalesup.org/~forgogozo/SGA4/). Ni
+  las notas de su editor («N. del E.») ni los pasajes que añade al texto principal se reproducen.
 - SGA 4½: la composición LaTeX francesa de Daniel Miller. Desde la versión 2026-12-02-r28, el español está en la forma
   de los lectores: comparado sección por sección con el francés corregido de nuestros lectores franceses, con cada
   decisión de estos trasladada, en tres formas generadas de un maestro anotado (GPT-6 Astra, OpenAI, ChatGPT Pro mode,
