@@ -17,6 +17,14 @@ Las versiones anteriores: `2026-08-27-r19` (la primera edición acumulada comple
 SGA 4½), `2026-11-10-r21` (SGA 1 y SGA 7 desde este repositorio) y `2026-11-12-r22` (quinta ronda de correcciones de
 SGA 7).
 
+## SGA 1: versión 2026-12-23-r33
+
+El texto se ha llevado, palabra por palabra y fórmula por fórmula, al impreso de 1971 (Lecture Notes in Mathematics 224), leído en sus
+imágenes. Todas las fórmulas y las referencias son las del francés, que procede de la edición LaTeX de los voluntarios del proyecto dirigido
+por Bas Edixhoven (arXiv math/0206203); lo que esa edición añadió en 2003 no se recoge. Un solo archivo,
+[`sources/SGA1/SGA1_ES_maestro_anotado.tex`](sources/SGA1/SGA1_ES_maestro_anotado.tex), da los tres libros. Las fuentes anteriores (`sga1_es.tex`
+y `units/`) quedan en el historial de git y en el ZIP de la versión r27.
+
 ## SGA 4: versión 2026-12-22-r31, revisada el 23 de diciembre de 2026
 
 Los tres tomos en un libro, en tres formas que salen de un mismo archivo, [sources/SGA4/SGA4_ES_maestro_anotado.tex](sources/SGA4/README.md).

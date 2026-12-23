@@ -1,5 +1,5 @@
 component	status	pages_in_cumulative	standalone_files	note
-SGA 1	complete/integrated	6-284	SGA1_ES_corregida.pdf,SGA1_ES_diplomatica.pdf	Corrected edition in the cumulative reader (2026-12-22-r29); diplomatic edition separate
+SGA 1	complete/integrated	6-284	SGA1_ES_texto_de_lectura.pdf,SGA1_ES_diplomatico.pdf,SGA1_ES_corregido_aparato.pdf	Separate files: the new version in three forms (2026-12-23-r33); the cumulative reader (2026-12-22-r29) still has the corrected edition of r27
 SGA 2	complete/integrated	285-481	SGA2_ES_corregida.pdf,SGA2_ES_diplomatica.pdf	Corrected edition in the cumulative reader (2026-12-22-r29); diplomatic edition separate
 SGA 3, Tomo I	complete/integrated	482-838	SGA3_TOMO_I_ES_texto_1970.pdf	Single edition (1970 text, 2026-11-26-r26) in the cumulative reader (2026-12-22-r29)
 SGA 3, Tomo II	complete/integrated	839-1202	SGA3_TOMO_II_ES_texto_1970.pdf	Single edition (1970 text, 2026-11-26-r26) in the cumulative reader (2026-12-22-r29)
