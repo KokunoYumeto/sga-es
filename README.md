@@ -87,8 +87,8 @@ Los PDF están en la publicación del
 | SGA 6 | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_corregida.pdf) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_diplomatica.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-11-15-r25/SGA6_ES_fuentes.zip) |
 | SGA 7, tomos I y II | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_texto_de_lectura.pdf) (texto de lectura; [con aparato](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_corregido_aparato.pdf)) | [PDF](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_diplomatico.pdf) | [ZIP](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_fuentes.zip), [registros](https://github.com/KokunoYumeto/sga-es/releases/download/v2026-12-22-r29/SGA7_ES_registros.zip) |
 
-Las fuentes actuales de SGA 1, SGA 4, SGA 5 y SGA 7 son los ZIP de la tabla. En el repositorio están también las de SGA 1 y SGA 4
-([sources/SGA1](sources/SGA1/README.md) y [sources/SGA4](sources/SGA4/README.md), un solo archivo para los tres libros de cada
+Las fuentes actuales de SGA 1, SGA 4, SGA 4½, SGA 5 y SGA 7 son los ZIP de la tabla. En el repositorio están también las de SGA 1, SGA 4 y SGA 4½
+([sources/SGA1](sources/SGA1/README.md), [sources/SGA4](sources/SGA4/README.md) y [sources/SGA4_MEDIO](sources/SGA4_MEDIO/README.md), un solo archivo para los tres libros de cada
 volumen) y las de los textos de SGA 5, SGA 6 y SGA 7 de noviembre ([SGA 5](sources/SGA5/README.md), [SGA 6](sources/SGA6/README.md) (con las correcciones del cotejo del francés, 15 de noviembre), [SGA 7, tomo I](sources/SGA7I), [SGA 7, tomo II](sources/SGA7II/README.md)).
 [SOURCE_AUTHORITY.md](SOURCE_AUTHORITY.md) dice de qué copia procede cada volumen.
 
